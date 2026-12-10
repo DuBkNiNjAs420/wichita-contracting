@@ -1,0 +1,3 @@
+const menuButton=document.querySelector(".nav-toggle");const siteNav=document.querySelector(".site-nav");
+if(menuButton&&siteNav){menuButton.addEventListener("click",()=>{const o=menuButton.getAttribute("aria-expanded")==="true";menuButton.setAttribute("aria-expanded",String(!o));menuButton.setAttribute("aria-label",o?"Open navigation":"Close navigation");siteNav.classList.toggle("is-open",!o)});siteNav.addEventListener("click",e=>{if(e.target instanceof Element&&e.target.closest("a")){menuButton.setAttribute("aria-expanded","false");menuButton.setAttribute("aria-label","Open navigation");siteNav.classList.remove("is-open")}})}
+const y=document.querySelector("[data-year]");if(y)y.textContent=String(new Date().getFullYear());
